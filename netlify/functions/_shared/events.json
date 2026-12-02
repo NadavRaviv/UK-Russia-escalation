@@ -1150,5 +1150,41 @@
       "title": "משרד ההגנה כותב ל-100,000 מילואימניקים אסטרטגיים לראשונה מאז המלחמה הקרה",
       "why": "משרד ההגנה שלח מכתבים, בחתימת שלושת ראשי הזרועות, לכ-100,000 מילואימניקים אסטרטגיים בצבא, בצי המלכותי וב-RAF. הם מבקשים מהמילואימניקים לעדכן פרטי קשר, עבודה וכישורים, ומציעים אימונים ותרגילים התנדבותיים, כמו Steadfast Defender של נאט״ו באביב הבא. זו אינה קריאה לגיוס. משרד ההגנה כינה זאת ”צעד מעשי לחיזוק המוכנות וההרתעה”; הטיימס והטלגרף קשרו זאת לאיומים הגוברים מצד רוסיה."
     }
+  },
+  {
+    "n": 65,
+    "date": "2026-12-01",
+    "approx": false,
+    "side": "ru",
+    "en": {
+      "label": "1 DEC 2026",
+      "short": "Ambassador's residence hit",
+      "title": "Russian strike on Kyiv damages the British ambassador's residence",
+      "why": "Shrapnel — GOV.UK says drone fragments — from an overnight Russian attack on Kyiv hits the British Ambassador's Residence on 1 December. The damage is minor and no staff are hurt. PM Andy Burnham calls it a reminder of Russia's ongoing bombardment, and his spokesperson calls the damage “minimal”. The FCDO summons the Russian Chargé d'Affaires the same day. The residence is in Ukraine, not on British soil, and it was not named in advance as a target — band 4."
+    },
+    "he": {
+      "label": "1 בדצמבר 2026",
+      "short": "מעון השגריר נפגע",
+      "title": "תקיפה רוסית על קייב פוגעת במעון השגריר הבריטי",
+      "why": "רסיסים — GOV.UK אומר שברי מזל״ט — מתקיפה רוסית לילית על קייב פוגעים ב-1 בדצמבר במעון השגריר הבריטי. הנזק קל ואיש מהצוות לא נפגע. ראש הממשלה אנדי ברנהאם מכנה זאת תזכורת להפגזה המתמשכת של רוסיה, ודוברו מכנה את הנזק ”מינימלי”. ה-FCDO מזמן את הממונה על העסקים הרוסי באותו יום. המעון נמצא באוקראינה, לא על אדמת בריטניה, והוא לא ננקב מראש כמטרה — רמה 4."
+    }
+  },
+  {
+    "n": 66,
+    "date": "2026-12-02",
+    "approx": false,
+    "side": "uk",
+    "en": {
+      "label": "2 DEC 2026",
+      "short": "17 Russia designations",
+      "title": "UK sanctions 1 individual and 16 entities under the Russia regime",
+      "why": "On 2 December the UK designates 1 individual and 16 entities under the Russia sanctions regime (IDs RUS3812 to RUS3828). Entities include Bureau 1440 and its subsidiary FAB Rassvet, Gazprom Space Systems, Vremya-Ch, 5S Group, Geofizika Cosmos, Uralredmet and Maison du Commerce du Togo. The individual is Maksim Filchenkov (RUS3815). The bulletin lists names and IDs only. A legal measure, not a strike threat — band 1."
+    },
+    "he": {
+      "label": "2 בדצמבר 2026",
+      "short": "17 הכללות על רוסיה",
+      "title": "בריטניה מטילה סנקציות על אדם אחד ו-16 גופים לפי משטר רוסיה",
+      "why": "ב-2 בדצמבר בריטניה מבצעת הכללה של אדם אחד ו-16 גופים לפי משטר הסנקציות על רוסיה (מזהים RUS3812 עד RUS3828). בין הגופים: Bureau 1440 והחברה־הבת שלה FAB Rassvet, Gazprom Space Systems, Vremya-Ch, 5S Group, Geofizika Cosmos, Uralredmet ו-Maison du Commerce du Togo. האדם הוא Maksim Filchenkov (RUS3815). הידיעון מפרט שמות ומזהים בלבד. צעד משפטי, לא איום תקיפה — רמה 1."
+    }
   }
 ]
