@@ -1186,5 +1186,23 @@
       "title": "בריטניה מטילה סנקציות על אדם אחד ו-16 גופים לפי משטר רוסיה",
       "why": "ב-2 בדצמבר בריטניה מבצעת הכללה של אדם אחד ו-16 גופים לפי משטר הסנקציות על רוסיה (מזהים RUS3812 עד RUS3828). בין הגופים: Bureau 1440 והחברה־הבת שלה FAB Rassvet, Gazprom Space Systems, Vremya-Ch, 5S Group, Geofizika Cosmos, Uralredmet ו-Maison du Commerce du Togo. האדם הוא Maksim Filchenkov (RUS3815). הידיעון מפרט שמות ומזהים בלבד. צעד משפטי, לא איום תקיפה — רמה 1."
     }
+  },
+  {
+    "n": 67,
+    "date": "2026-12-03",
+    "approx": false,
+    "side": "ru",
+    "en": {
+      "label": "3 DEC 2026",
+      "short": "GPS jamming of RN patrol ships",
+      "title": "HMS Tyne, Severn and Mersey hit by GPS jamming while shadowing Russian warships",
+      "why": "The Times, reported by Portsmouth News on 2 December, says HMS Tyne, HMS Severn and HMS Mersey have been affected by GPS jamming this year while monitoring Russian warships. Lieutenant Commander Sam Fields, commanding HMS Tyne, called it a relatively new phenomenon that started this year. Asked if Moscow's fleet was responsible, he said: “That's what we think, but it's for other people to decide on the source.” He would not say whether it came from a particular vessel, and said merchant traffic in the area was also affected. Operational tasks to monitor Kremlin warships and submarines around the British coastline are up 41% this year. The article does not date individual jamming incidents, and the UK government has not officially attributed the jamming to Russia."
+    },
+    "he": {
+      "label": "3 בדצמבר 2026",
+      "short": "שיבוש GPS על אוניות סיור של הצי המלכותי",
+      "title": "HMS Tyne, HMS Severn ו-HMS Mersey נפגעו משיבוש GPS בזמן שעקבו אחרי אוניות מלחמה רוסיות",
+      "why": "הטיימס, כפי שדיווח Portsmouth News ב-2 בדצמבר, אומר ש-HMS Tyne, HMS Severn ו-HMS Mersey הושפעו משיבוש GPS השנה בזמן מעקב אחרי אוניות מלחמה רוסיות. לוטננט קומנדר סם פילדס, מפקד HMS Tyne, כינה זאת תופעה חדשה יחסית שהחלה השנה. כשנשאל אם הצי של מוסקבה אחראי, אמר: ”זה מה שאנחנו חושבים, אבל לאחרים להחליט על המקור.” הוא לא היה מוכן לומר אם השיבוש הגיע מכלי שיט מסוים, ואמר שגם התנועה המסחרית באזור הושפעה. המשימות המבצעיות למעקב אחרי אוניות מלחמה וצוללות של הקרמלין סביב קו החוף הבריטי עלו ב-41% השנה. הכתבה אינה מתארכת אירועי שיבוש בודדים, וממשלת בריטניה לא ייחסה רשמית את השיבוש לרוסיה."
+    }
   }
 ]
