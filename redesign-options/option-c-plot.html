@@ -50,6 +50,7 @@ try { if (localStorage.getItem("uk-ru-theme") === "dark") document.documentEleme
       heroCta: "Explore the plot", plotTitle: "Every event, placed by danger and impact",
       plotLede: "Each dot is one logged event. Higher means more dangerous, further right means more impact. Tap a dot to read it.",
       domains: "Filter by domain", all: "All domains", showing: "Showing", through: "through", of: "of",
+      none: "No events in this domain.",
       slider: "Show events up to", play: "Play through the dates", pause: "Pause", prev: "Earlier", next: "Later", band: "Band",
       listTitle: "Events in date order", showAll: "Show all", showLess: "Show fewer", onPlot: "Show on plot",
       statement: "Read the record, then ask it a question.", open: "Open the live tracker", ask: "Ask the tracker",
@@ -65,6 +66,7 @@ try { if (localStorage.getItem("uk-ru-theme") === "dark") document.documentEleme
       heroCta: "לחקור את התרשים", plotTitle: "כל האירועים, לפי סכנה והשפעה",
       plotLede: "כל נקודה היא אירוע אחד ברישום. גבוה יותר משמעו מסוכן יותר, ימינה משמעו השפעה גדולה יותר. הקישו על נקודה כדי לקרוא.",
       domains: "סינון לפי תחום", all: "כל התחומים", showing: "מוצגים", through: "עד", of: "מתוך",
+      none: "אין אירועים בתחום הזה.",
       slider: "הצג אירועים עד", play: "הרצה על פני התאריכים", pause: "עצירה", prev: "קודם", next: "הבא", band: "רמה",
       listTitle: "האירועים לפי תאריך", showAll: "הצג הכול", showLess: "הצג פחות", onPlot: "הצג בתרשים",
       statement: "קראו את התיעוד, ואז שאלו אותו שאלה.", open: "למעקב החי", ask: "שאלו את המעקב",
@@ -275,6 +277,10 @@ try { if (localStorage.getItem("uk-ru-theme") === "dark") document.documentEleme
 
     const list = shown.slice().reverse();
     const cut = state.expand ? list : list.slice(0, 8);
+    if (!list.length) {
+      $("rows").innerHTML = "";
+      $("more").innerHTML = `<p class="rows__empty">${esc(c.none)}</p>`;
+    } else {
     $("rows").innerHTML = cut
       .map(
         (e) => `<li>
@@ -286,6 +292,7 @@ try { if (localStorage.getItem("uk-ru-theme") === "dark") document.documentEleme
       .join("");
     $("rows").querySelectorAll("[data-pick]").forEach((b) => b.addEventListener("click", () => select(Number(b.dataset.pick), true)));
     $("more").innerHTML = list.length > 8 ? `<button type="button" class="chip" id="moreBtn">${esc(state.expand ? c.showLess : c.showAll + " (" + list.length + ")")}</button>` : "";
+    }
     const mb = $("moreBtn");
     if (mb) mb.addEventListener("click", () => { state.expand = !state.expand; update(); $("moreBtn").focus(); });
   }

@@ -85,7 +85,7 @@
       periodsLede: "The record falls into four stretches. Each shows how many events it holds and the one that scored highest for danger.",
       topIn: "Highest danger", jump: "Go to the period",
       domEyebrow: "By domain", domTitle: "Browse the record by what was affected",
-      domLede: "Five domains, from army systems to sanctions. Choose one to see its photograph and its events.",
+      domLede: "Six domains, from army systems to cyber and sanctions. Choose one to see its photograph and its events.",
       showAllN: "Show all", fewer: "Show fewer",
       tlEyebrow: "Every event", tlTitle: "The full timeline, newest first", side: "Side", all: "All", reset: "Reset",
       storyEyebrow: "Highest danger on record", why: "Why it is scored this way",
@@ -100,7 +100,7 @@
       periodsLede: "התיעוד מתחלק לארבע תקופות. בכל אחת מספר האירועים והאירוע בעל ציון הסכנה הגבוה ביותר.",
       topIn: "הסכנה הגבוהה ביותר", jump: "לתקופה",
       domEyebrow: "לפי תחום", domTitle: "עיינו בתיעוד לפי מה שנפגע",
-      domLede: "חמישה תחומים, ממערכות צבא ועד סנקציות. בחרו תחום כדי לראות את התמונה ואת האירועים שלו.",
+      domLede: "שישה תחומים, ממערכות צבא ועד סייבר וסנקציות. בחרו תחום כדי לראות את התמונה ואת האירועים שלו.",
       showAllN: "הצג הכול", fewer: "הצג פחות",
       tlEyebrow: "כל האירועים", tlTitle: "ציר הזמן המלא, מהחדש לישן", side: "צד", all: "הכול", reset: "איפוס",
       storyEyebrow: "הסכנה הגבוהה ביותר ברישום", why: "למה זה הציון",
@@ -203,12 +203,15 @@
     const d = state.domain;
     const rows = U.events.filter((e) => e.domain === d).slice().reverse();
     const cut = state.domainAll ? rows : rows.slice(0, 4);
-    const key = DOMAIN_PHOTO[d];
+    const key = DOMAIN_PHOTO[d] || "signals";
     const panel = $("tabpanel");
     panel.setAttribute("aria-labelledby", "tab-" + d);
+    const list = rows.length
+      ? `<ul class="mini">${cut.map((e) => `<li><div class="meta mono"><time datetime="${e.date}">${esc(ev(e).label)}</time>${sideTag(e)}${ringMark(e)}</div><h4>${esc(ev(e).title)}</h4>${whyHtml(e)}</li>`).join("")}</ul>
+      ${rows.length > 4 ? `<div class="more" style="margin:0"><button type="button" class="chip" style="border-radius:0" id="domMore">${esc(state.domainAll ? c.fewer : c.showAllN + " (" + rows.length + ")")}</button></div>` : ""}`
+      : `<p class="empty-dom">${esc(lang === "he" ? "אין אירועים בתחום הזה." : "No events in this domain.")}</p>`;
     panel.innerHTML = `<figure style="margin:0">${img(key, { w: 1200, ratio: 1.6, sizes: "(min-width: 60rem) 58vw, 100vw" })}<figcaption><p class="credit">${esc(t("illustrative"))} ${creditInner(key, lang)}</p></figcaption></figure>
-      <ul class="mini">${cut.map((e) => `<li><div class="meta mono"><time datetime="${e.date}">${esc(ev(e).label)}</time>${sideTag(e)}${ringMark(e)}</div><h4>${esc(ev(e).title)}</h4>${whyHtml(e)}</li>`).join("")}</ul>
-      ${rows.length > 4 ? `<div class="more" style="margin:0"><button type="button" class="chip" style="border-radius:0" id="domMore">${esc(state.domainAll ? c.fewer : c.showAllN + " (" + rows.length + ")")}</button></div>` : ""}`;
+      ${list}`;
     panel.classList.remove("is-in");
     void panel.offsetWidth;
     panel.classList.add("is-in");

@@ -267,6 +267,14 @@
   isolation: isolate;
 }
 
+.ecard--domain[data-domain-go="6"] {
+  box-shadow: inset 0 3px 0 var(--color-domain-cyber);
+}
+
+.chip[data-f="domain"][data-v="6"] .n {
+  color: var(--color-domain-cyber);
+}
+
 .ecard--domain img {
   position: absolute;
   inset: 0;

@@ -20,6 +20,7 @@
     westminster: { id: "1750872310330-80191a871b36", pos: "50% 40%", page: "xnqYSIK6UA0", by: "Martine Mussies", alt: "The Palace of Westminster under a cloudy sky" },
     bigben: { id: "1760308379607-5b08da6a80b5", pos: "50% 36%", page: "p_Aj0pSguPE", by: "Emre ÇOBAN", alt: "Elizabeth Tower and the Houses of Parliament at dusk" },
     thames: { id: "1766775835279-0a94d7b45ddb", pos: "50% 35%", page: "pfOAVqVTPUs", by: "Miguel Joya", alt: "The Houses of Parliament across the Thames under a pale sky" },
+    signals: { id: "1558494949-ef010cbdcc31", pos: "50% 40%", alt: "Rows of lit server racks in a dark room" },
   };
 
   const OVERRIDE = {
@@ -41,11 +42,12 @@
       case 3: return "refinery";
       case 4: return e.side === "ru" ? (e.id % 2 ? "basil" : "kremlin") : (e.id % 2 ? "thames" : "westminster");
       case 5: return "tanker";
+      case 6: return "signals";
       default: return "thames";
     }
   }
 
-  const DOMAIN_PHOTO = { 1: "drone", 2: "carrier", 3: "atc", 4: "westminster", 5: "tanker" };
+  const DOMAIN_PHOTO = { 1: "drone", 2: "carrier", 3: "atc", 4: "westminster", 5: "tanker", 6: "signals" };
 
   const url = (key, w) => `${CDN}${PHOTOS[key].id}?auto=format&q=70&w=${w}`;
 
@@ -56,8 +58,12 @@
     return `<img class="${cls}" src="${url(key, w)}" srcset="${srcset}" sizes="${sizes}" width="${w}" height="${h}" alt="${esc(alt ?? PHOTOS[key].alt)}" style="object-position:${PHOTOS[key].pos || "50% 50%"}${PHOTOS[key].view ? `;object-view-box:${PHOTOS[key].view}` : ""}" ${eager ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}>`;
   }
 
-  const creditInner = (key, lang) =>
-    `${lang === "he" ? "צילום" : "Photo"}: <a href="https://unsplash.com/photos/${PHOTOS[key].page}" rel="noopener">${esc(PHOTOS[key].by)}</a> / <a href="https://unsplash.com/" rel="noopener">Unsplash</a>`;
+  const creditInner = (key, lang) => {
+    const p = PHOTOS[key];
+    const photo = lang === "he" ? "צילום" : "Photo";
+    if (!p.page) return `${photo}: <a href="https://unsplash.com/" rel="noopener">Unsplash</a>`;
+    return `${photo}: <a href="https://unsplash.com/photos/${p.page}" rel="noopener">${esc(p.by)}</a> / <a href="https://unsplash.com/" rel="noopener">Unsplash</a>`;
+  };
   const credit = (key, lang) => `<span class="credit">${creditInner(key, lang)}</span>`;
 
   const PHASES = [

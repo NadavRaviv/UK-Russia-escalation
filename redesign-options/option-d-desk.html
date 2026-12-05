@@ -161,7 +161,7 @@
     $("rails").innerHTML =
       rail("feat", c.featured, c.featuredNote, feat.map((e, i) => card(e, i < 2)).join("")) +
       rail("late", c.latest, c.latestNote, late.map((e) => card(e)).join("")) +
-      rail("dom", c.domains, c.domainsNote, [1, 2, 3, 4, 5].map(domainCard).join(""));
+      rail("dom", c.domains, c.domainsNote, u.domains.map((_, i) => domainCard(i + 1)).join(""));
 
     $("browse").innerHTML = `<div class="rail-head"><h2 id="browse-h">${esc(c.browse)}</h2><p class="legend"><span>${ringMark({ direct: true })} ${esc(u.k1)}</span> <span>${ringMark({ direct: false })} ${esc(u.k2)}</span></p></div>
       <div class="filters" id="filters"></div>
