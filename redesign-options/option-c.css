@@ -556,6 +556,15 @@ html[lang="he"] .hero .lede {
   color: var(--color-muted);
 }
 
+.tile[data-domain="6"]::before {
+  content: "";
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: var(--color-domain-cyber);
+  flex: none;
+}
+
 @media (hover: hover) and (pointer: fine) {
   .tile:hover {
     background: var(--color-paper-3);
@@ -931,6 +940,13 @@ html[lang="he"] .timebar__row {
    as a column and the titles start on one reading edge. Narrow screens stack the lanes. */
 .rows {
   border-block-start: var(--rule-hair) solid var(--color-rule);
+}
+
+.rows__empty {
+  margin: 0;
+  padding-block: var(--space-md);
+  color: var(--color-muted);
+  font-size: var(--text-sm);
 }
 
 .rows li {

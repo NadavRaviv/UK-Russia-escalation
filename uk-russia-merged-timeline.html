@@ -250,7 +250,7 @@
   /* Events, Bands, Domain and Levels each have their own photograph.
      Events: a wall calendar. Bands: empty lanes. Domain: a train on a viaduct.
      Levels: bright flames around logs in a fireplace.
-     Domain: five labelled boxes with a hairline between them. */
+     Domain: six labelled boxes with a hairline between them. */
   .hero__draw{display:none}
   header.hero.hero--drawn{
     display:grid;
@@ -324,26 +324,27 @@
     content:"";display:block;height:1px;margin:var(--space-lg) var(--space-md) 0;
     background:var(--color-rule);
   }
-  .dom5{
-    display:grid;grid-template-columns:repeat(5, minmax(0, 1fr));
+  .dom6{
+    display:grid;grid-template-columns:repeat(6, minmax(0, 1fr));
     margin:0;padding:0;list-style:none;
     border:var(--rule-hair) solid var(--color-rule);border-radius:var(--radius-md);overflow:hidden;
   }
-  .dom5 li{
+  .dom6 li{
     min-width:0;margin:0;padding:var(--space-md) var(--space-sm);
     border-inline-start:var(--rule-hair) solid var(--color-rule);
     color:var(--color-ink);font-family:var(--font-body);font-size:var(--text-sm);
     font-weight:600;line-height:var(--leading-snug);
   }
-  .dom5 li:first-child{border-inline-start:0}
-  .dom5 b{
+  .dom6 li:first-child{border-inline-start:0}
+  .dom6 b{
     display:block;margin-block-end:var(--space-2xs);
     font-family:var(--font-display);font-size:var(--text-lg);font-weight:600;font-style:normal;
   }
+  .dom6 li:nth-child(6) b{color:var(--color-domain-cyber)}
   @media (max-width: 40rem){
-    .dom5{grid-template-columns:minmax(0, 1fr)}
-    .dom5 li{border-inline-start:0;border-block-start:var(--rule-hair) solid var(--color-rule)}
-    .dom5 li:first-child{border-block-start:0}
+    .dom6{grid-template-columns:minmax(0, 1fr)}
+    .dom6 li{border-inline-start:0;border-block-start:var(--rule-hair) solid var(--color-rule)}
+    .dom6 li:first-child{border-block-start:0}
   }
   @media (min-width: 60rem){
     header.hero.hero--drawn{
@@ -537,15 +538,15 @@
     padding-bottom:4px;
   }
   .overview:not(.layout-outline) .band{flex:1 1 0;min-width:210px;width:auto}
-  /* Five domain cards share the same row. A slightly lower floor keeps them
+  /* Six domain cards share the same row. A slightly lower floor keeps them
      inside the 1180px wrap on a laptop; below that the row scrolls, as before. */
-  .overview.layout-domain .band{min-width:180px}
+  .overview.layout-domain .band{min-width:148px}
   .overview.layout-outline .bands{flex-direction:column;flex-wrap:nowrap;overflow:visible}
   .overview.layout-outline .band{flex:none;width:100%;min-width:0}
   @media (max-width: 720px){
     .overview:not(.layout-kanban):not(.layout-domain) .bands{flex-direction:column;overflow:visible}
     .overview:not(.layout-kanban):not(.layout-domain) .band{flex:none;width:100%;min-width:0}
-    /* Five domain cards do not fit a phone as a row. Stack them, full width. */
+    /* Six domain cards do not fit a phone as a row. Stack them, full width. */
     .overview.layout-domain .bands{flex-direction:column;flex-wrap:nowrap;overflow:visible}
     .overview.layout-domain .band{flex:none;width:100%;min-width:0}
   }
@@ -841,6 +842,7 @@
   .band > summary:focus-visible::after{border-color:var(--color-ink)}
   .band .meter{height:3px;border-radius:2px;background:rgba(148,163,184,.13);overflow:hidden;margin-bottom:var(--space-sm)}
   .band .meter i{display:block;height:100%;background:var(--yellow);opacity:.75}
+  .overview.layout-domain .band--d6 .meter i{background:var(--color-domain-cyber);opacity:1}
   .band .num{font-family:var(--font-body);font-size:var(--text-xs);font-weight:600;letter-spacing:0;color:var(--soft)}
   .band h4{font-family:var(--font-display);font-size:var(--text-xl);font-weight:700;margin:var(--space-2xs) 0 var(--space-xs);line-height:var(--leading-tight);overflow-wrap:anywhere}
   .band .def{font-size:var(--text-sm);color:var(--muted);line-height:var(--leading-snug);margin:0 0 var(--space-sm)}
@@ -1199,12 +1201,13 @@
         </div>
       </div>
       <div class="draw draw--domain" aria-hidden="true">
-        <ol class="dom5" id="domainBoxes">
+        <ol class="dom6" id="domainBoxes">
           <li><b>1</b> War systems</li>
           <li><b>2</b> War geography</li>
           <li><b>3</b> Ordinary systems</li>
           <li><b>4</b> Cities</li>
           <li><b>5</b> Money</li>
+          <li><b>6</b> Cyber</li>
         </ol>
       </div>
     </div>
@@ -1371,7 +1374,7 @@ const T = {
     ledes:{
       outline:"Since 15 August, events have been coming 2.3 times faster. The Russian rows are getting more dangerous, and the stakes are getting higher. Sixty-eight dated events, from both sides.",
       kanban:"This screen asks how clearly Britain is named, not how scary the event is. The top band is only for a named British thing under a strike threat or a hidden act. Navy and diplomat rows stay in the routine band.",
-      domain:"This screen sorts each event by its subject: army kit, a place in the war, ordinary systems such as airports and cables, cities and diplomacy, or money and sanctions. The cut is about the subject, not about how dangerous it is.",
+      domain:"This screen sorts each event by its subject: army kit, a place in the war, ordinary systems such as airports and cables, cities and diplomacy, money and sanctions, or a named cyber or influence act. The cut is about the subject, not about how dangerous it is.",
       danger:"This screen places every event by two scores. Higher means more danger. Further right means bigger stakes if it happens. Blue is a British or western act, red is Russian, and the two American events are grey.",
       ladder:"This screen puts each event on a ladder, from a news story up to civilians getting hurt. The UK–Russia line is set to today. The other wars are set to the day they started, so the shapes can be compared.",
       munger:"This screen uses Charlie Munger's list of common mistakes in judgement. Each card names a bias, a way to correct it, and something to watch off the obvious UK–Russia story. These are not predictions."
@@ -1395,11 +1398,11 @@ const T = {
     ovTitle:"Bands · how directly Britain is named",
     ovNote:"A third axis, and the only one on this page that is a judgement rather than a fact on the record. The test is how explicitly Britain is the object of a signal — not how alarming its content is. The top band adds a second cut: the named object sits under a strike threat or a concealed act, so notified gunnery and diplomat rows stay routine. That is also why an unannounced nuclear exercise and an American trip to Moscow both sit in the first band. Flag and ring keep their meanings.",
     ovTitleDomain:"Domains · the kind of object in play",
-    ovNoteDomain:"War versus civil, infrastructure versus zone, and money as its own card. War infra is army systems and the plants that make them. War zones are military geography — a front, a base, a stretch of water. Civil infra is the systems of ordinary life: airports, courts, energy plants. Civil zone is cities and diplomatic space. Money and sanctions is packages, asset freezes, designations, enforcement, and other financial measures between Britain and Russia. Nothing in this set is a strike on London buildings. Like the bands, this cut is a judgement. Flag and ring keep their meanings.",
+    ovNoteDomain:"War versus civil, infrastructure versus zone, money as its own card, and cyber as its own card. War infra is army systems and the plants that make them. War zones are military geography — a front, a base, a stretch of water. Civil infra is the systems of ordinary life: airports, courts, energy plants. Civil zone is cities and diplomatic space. Money and sanctions is packages, asset freezes, designations, enforcement, and other financial measures between Britain and Russia. Cyber and influence is an attributed cyber attack, electronic warfare such as GPS jamming, or an influence or disinformation operation against the UK, when a government body or a credible source names the act. Speeches and claims stay off. Nothing in this set is a strike on London buildings. Like the bands, this cut is a judgement. Flag and ring keep their meanings.",
     ovViewLabel:"View",
     ovKanban:"Bands", ovKanbanHint:"how direct",
     ovOutline:"Events", ovOutlineHint:"by date",
-    ovDomain:"Domain", ovDomainHint:"war / civil / money",
+    ovDomain:"Domain", ovDomainHint:"war / civil / money / cyber",
     ovDanger:"Danger", ovDangerHint:"signal strength",
     ovMunger:"Biases & surprises", ovMungerHint:"25 misjudgments · locked",
     ovLadder:"Levels", ovLadderHint:"escalation ladder · UK–Russia vs three wars",
@@ -1431,7 +1434,11 @@ const T = {
     playLabel:"Play through the dates", pauseLabel:"Pause",
     tlTitle:"Timeline", tlCount:"68 events · Feb – Dec 2026",
     footLine:"Sixty-eight rows, February to December 2026. Every row carries its source.",
-    metaFmt:(n,r,rng)=>(n===1?"1 row":n+" rows")+" &nbsp;·&nbsp; "+rng+"<br>"+r,
+    metaFmt:(n,r,rng)=>{
+      const label = n===1?"1 row":n+" rows";
+      const head = rng ? label+" &nbsp;·&nbsp; "+rng : label;
+      return r ? head+"<br>"+r : head;
+    },
     bands:[
       {name:"Britain not named", def:"Background, structural, or deliberately concealed. Britain is not the object."},
       {name:"Britain named, routine", def:"Diplomatic and naval friction, inside the ordinary run of statecraft."},
@@ -1443,7 +1450,8 @@ const T = {
       {name:"War zones", def:"War actions in a military geography: a front, a base, or a stretch of naval water."},
       {name:"Civil infra", def:"The systems of ordinary life: airports, courts, energy plants, cables and emergency radio. The NATS outage and the Swindon court case sit here."},
       {name:"Civil zone", def:"Civilian geography: cities, capitals, diplomatic space. No strike on London buildings is in this set."},
-      {name:"Money & sanctions", def:"Sanctions packages, asset freezes, designations, enforcement, and other financial measures between Britain and Russia."}
+      {name:"Money & sanctions", def:"Sanctions packages, asset freezes, designations, enforcement, and other financial measures between Britain and Russia."},
+      {name:"Cyber & influence", def:"Attributed cyber attacks, electronic warfare such as GPS jamming, and influence or disinformation operations against the UK, when a government body or a credible source names the act. Speeches and claims stay off this card."}
     ],
     sides:{uk:"UK", ru:"RU", ot:"US"},
     ago:(n,soft)=>n===0?"today":n===1?"yesterday":(soft?"~":"")+n+"d ago",
@@ -1476,7 +1484,7 @@ const T = {
     ledes:{
       outline:"מאז 15 באוגוסט האירועים מגיעים פי 2.3 יותר מהר. השורות הרוסיות נעשות מסוכנות יותר, והמחיר שלהן עולה. שישים ושמונה אירועים עם תאריך, משני הצדדים.",
       kanban:"המסך הזה שואל עד כמה בריטניה נקובה בשם, לא עד כמה האירוע מפחיד. הרמה העליונה היא רק כשדבר בריטי מסוים נמצא תחת איום תקיפה או מעשה מוסתר. שורות של צי ודיפלומטיה נשארות ברמה הרגילה.",
-      domain:"המסך הזה ממיין כל אירוע לפי הנושא: ציוד צבאי, מקום במלחמה, מערכות רגילות כמו נמלי תעופה וכבלים, ערים ודיפלומטיה, או כסף וסנקציות. החיתוך הוא על הנושא, לא על מידת הסכנה.",
+      domain:"המסך הזה ממיין כל אירוע לפי הנושא: ציוד צבאי, מקום במלחמה, מערכות רגילות כמו נמלי תעופה וכבלים, ערים ודיפלומטיה, כסף וסנקציות, או מעשה סייבר או השפעה שנקוב בשם. החיתוך הוא על הנושא, לא על מידת הסכנה.",
       danger:"המסך הזה ממקם כל אירוע לפי שני ציונים. למעלה פירושו יותר סכנה. ימינה פירושו מחיר גדול יותר אם זה קורה. כחול הוא מהלך בריטי או מערבי, אדום הוא רוסי, ושני האירועים האמריקאיים אפורים.",
       ladder:"המסך הזה שם כל אירוע על סולם, מכתבה בעיתון ועד פגיעה באזרחים. הקו של בריטניה ורוסיה יושב על היום. המלחמות האחרות יושבות על היום שבו פרצו, כדי להשוות את הצורה.",
       munger:"המסך הזה משתמש ברשימה של צ'ארלי מאנגר לטעויות שיפוט נפוצות. כל כרטיס מציין הטיה, דרך לתקן אותה, ומשהו לעקוב אחריו מחוץ לסיפור הברור של בריטניה ורוסיה. אלה לא תחזיות."
@@ -1500,11 +1508,11 @@ const T = {
     ovTitle:"רמות · מידת הישירות שבה בריטניה נקובה",
     ovNote:"ציר שלישי, והיחיד בדף הזה שהוא שיפוט ולא עובדה מתועדת. המבחן הוא עד כמה בריטניה היא במפורש מושא האיתות — לא עד כמה תוכנו מדאיג. הרמה העליונה דורשת גם איום תקיפה או מעשה מוסתר, ולכן ירי שהודיעו עליו מראש ושורות דיפלומטיות נשארים ברמה השגרתית. לכן גם תרגיל גרעיני ללא הודעה וביקור אמריקאי במוסקבה יושבים שניהם ברמה הראשונה. הדגל והטבעת שומרים על משמעותם.",
     ovTitleDomain:"תחומים · סוג המושא",
-    ovNoteDomain:"מלחמה מול אזרחי, תשתיות מול זירה, וכסף בכרטיס משלו. תשתית מלחמה היא מערכות הצבא והמפעלים שמייצרים אותן. אזורי מלחמה הם גאוגרפיה צבאית — חזית, בסיס, מקטע מים. תשתית אזרחית היא מערכות החיים הרגילים: נמלי תעופה, בתי משפט, מתקני אנרגיה. אזור אזרחי הוא ערים ומרחב דיפלומטי. כסף וסנקציות הם חבילות, הקפאת נכסים, הכללה ברשימות, אכיפה, וצעדים כספיים אחרים בין בריטניה לרוסיה. אין במערך תקיפה על בניינים בלונדון. כמו הרמות, גם החיתוך הזה הוא שיפוט. הדגל והטבעת שומרים על משמעותם.",
+    ovNoteDomain:"מלחמה מול אזרחי, תשתיות מול זירה, כסף בכרטיס משלו, וסייבר בכרטיס משלו. תשתית מלחמה היא מערכות הצבא והמפעלים שמייצרים אותן. אזורי מלחמה הם גאוגרפיה צבאית — חזית, בסיס, מקטע מים. תשתית אזרחית היא מערכות החיים הרגילים: נמלי תעופה, בתי משפט, מתקני אנרגיה. אזור אזרחי הוא ערים ומרחב דיפלומטי. כסף וסנקציות הם חבילות, הקפאת נכסים, הכללה ברשימות, אכיפה, וצעדים כספיים אחרים בין בריטניה לרוסיה. סייבר והשפעה הם מתקפת סייבר מיוחסת, לוחמה אלקטרונית כמו שיבוש GPS, או מבצע השפעה או דיסאינפורמציה נגד בריטניה, כשגוף ממשלתי או מקור אמין נוקב במעשה. נאומים וטענות נשארים בחוץ. אין במערך תקיפה על בניינים בלונדון. כמו הרמות, גם החיתוך הזה הוא שיפוט. הדגל והטבעת שומרים על משמעותם.",
     ovViewLabel:"תצוגה",
     ovKanban:"רמות", ovKanbanHint:"מידת הישירות",
     ovOutline:"אירועים", ovOutlineHint:"לפי תאריך",
-    ovDomain:"תחום", ovDomainHint:"מלחמה / אזרחי / כסף",
+    ovDomain:"תחום", ovDomainHint:"מלחמה / אזרחי / כסף / סייבר",
     ovDanger:"סכנה", ovDangerHint:"עוצמת האיתות",
     ovMunger:"הטיות והפתעות", ovMungerHint:"25 שיפוטים שגויים · נעול",
     ovLadder:"רמות מעלה/מטה", ovLadderHint:"סולם הסלמה · בריטניה–רוסיה מול שלוש מלחמות",
@@ -1536,7 +1544,11 @@ const T = {
     playLabel:"הרצה על פני התאריכים", pauseLabel:"עצירה",
     tlTitle:"ציר הזמן", tlCount:"68 אירועים · פברואר–דצמבר 2026",
     footLine:"שישים ושמונה שורות, פברואר עד דצמבר 2026. לכל שורה מצורף מקור.",
-    metaFmt:(n,r,rng)=>(n===1?"שורה אחת":n+" שורות")+" &nbsp;·&nbsp; "+rng+"<br>"+r,
+    metaFmt:(n,r,rng)=>{
+      const label = n===1?"שורה אחת":n+" שורות";
+      const head = rng ? label+" &nbsp;·&nbsp; "+rng : label;
+      return r ? head+"<br>"+r : head;
+    },
     bands:[
       {name:"בריטניה אינה נקובה", def:"רקע, מהלך מבני, או פעולה שהוסתרה בכוונה. בריטניה אינה המושא."},
       {name:"בריטניה נקובה, שגרתי", def:"חיכוך דיפלומטי וימי, בתוך ההתנהלות המדינית הרגילה."},
@@ -1548,7 +1560,8 @@ const T = {
       {name:"אזורי מלחמה", def:"פעולות מלחמה בגאוגרפיה צבאית: חזית, בסיס, או מקטע מים ימי."},
       {name:"תשתית אזרחית", def:"מערכות החיים הרגילים: נמלי תעופה, בתי משפט, מתקני אנרגיה, כבלים ורדיו חירום. תקלת NATS ותיק סווינדון יושבים כאן."},
       {name:"אזור אזרחי", def:"גאוגרפיה אזרחית: ערים, בירות, מרחב דיפלומטי. אין במערך תקיפה על בניינים בלונדון."},
-      {name:"כסף וסנקציות", def:"חבילות סנקציות, הקפאת נכסים, הכללה ברשימות, אכיפה, וצעדים כספיים אחרים בין בריטניה לרוסיה."}
+      {name:"כסף וסנקציות", def:"חבילות סנקציות, הקפאת נכסים, הכללה ברשימות, אכיפה, וצעדים כספיים אחרים בין בריטניה לרוסיה."},
+      {name:"סייבר והשפעה", def:"מתקפות סייבר מיוחסות, לוחמה אלקטרונית כמו שיבוש GPS, ומבצעי השפעה או דיסאינפורמציה נגד בריטניה, כשגוף ממשלתי או מקור אמין נוקב במעשה. נאומים וטענות נשארים מחוץ לכרטיס."}
     ],
     sides:{uk:"בריטניה", ru:"רוסיה", ot:"ארה\u05f4\u05d1"},
     ago:(n,soft)=>n===0?"היום":n===1?"אתמול":(!soft&&n===2)?"לפני יומיים":"לפני "+(soft?"~":"")+n+" ימים",
@@ -3170,8 +3183,9 @@ function renderBands(code){
     const ru = rows.filter(e => e.side === "ru").length;
     const uk = rows.filter(e => e.side === "uk").length;
     const ot = rows.length - ru - uk;
-    const split = [ru + " " + t.sides.ru, uk + " " + t.sides.uk]
-      .concat(ot ? [ot + " " + t.sides.ot] : []).join(" / ");
+    const split = rows.length
+      ? [ru + " " + t.sides.ru, uk + " " + t.sides.uk].concat(ot ? [ot + " " + t.sides.ot] : []).join(" / ")
+      : "";
     const range = rows.length
       ? (() => {
           const a = shortDate(rows[0].date, t, rows[0].approx);
@@ -3182,8 +3196,17 @@ function renderBands(code){
       : "";
 
     const card = document.createElement("details");
-    card.className = "band";
+    card.className = "band" + (view === "domain" ? " band--d" + (bi + 1) : "");
     card.open = true;
+    const eventsHtml = rows.length
+      ? rows.map(e =>
+        '<div class="ev ' + e.rag + '"><span class="m">' + FLAGS[e.side] + '</span>' +
+        '<span class="t">' + e[code].short +
+        '<span class="d">' + shortDate(e.date, t, e.approx) + '</span></span></div>'
+      ).join("")
+      : (view === "domain"
+        ? '<p class="def">' + (code === "he" ? "אין אירועים בתחום הזה." : "No events in this domain.") + '</p>'
+        : "");
     card.innerHTML =
       '<summary>' +
       '<div class="meter"><i style="width:' + ((bi + 1) / cards.length * 100) + '%"></i></div>' +
@@ -3192,13 +3215,7 @@ function renderBands(code){
       '<p class="def">' + b.def + '</p>' +
       '<div class="meta">' + t.metaFmt(rows.length, split, range) + '</div>' +
       '</summary>' +
-      '<div class="band__events">' +
-      rows.map(e =>
-        '<div class="ev ' + e.rag + '"><span class="m">' + FLAGS[e.side] + '</span>' +
-        '<span class="t">' + e[code].short +
-        '<span class="d">' + shortDate(e.date, t, e.approx) + '</span></span></div>'
-      ).join("") +
-      '</div>';
+      '<div class="band__events">' + eventsHtml + '</div>';
     host.appendChild(card);
   });
 }
@@ -3412,8 +3429,8 @@ const HERO_SLIPS = [
   { en: "24 NOV", he: "24 נוב׳", x: "80%", y: "46%", r: "1deg" },
 ];
 const HERO_DOMAINS = {
-  en: ["War systems", "War geography", "Ordinary systems", "Cities", "Money"],
-  he: ["מערכות מלחמה", "גאוגרפיה", "מערכות אזרחיות", "ערים", "כסף"],
+  en: ["War systems", "War geography", "Ordinary systems", "Cities", "Money", "Cyber"],
+  he: ["מערכות מלחמה", "גאוגרפיה", "מערכות אזרחיות", "ערים", "כסף", "סייבר"],
 };
 
 function drawnKind(){
@@ -3477,6 +3494,7 @@ function droneCredit(code){
 }
 
 function paintHero(){
+  paintDrawnBits();
   const img = document.getElementById("heroPhoto");
   const hero = document.querySelector("header.hero");
   const creditEl = document.getElementById("contextCredit");

@@ -410,6 +410,20 @@ h3 {
   background: var(--color-marker);
 }
 
+.tab[data-d="6"] .tab__n {
+  color: var(--color-domain-cyber);
+}
+
+.tab[data-d="6"][aria-selected="true"]::before {
+  background: var(--color-domain-cyber);
+}
+
+.empty-dom {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: var(--text-md);
+}
+
 .tab[aria-selected="true"] .tab__def {
   display: block;
 }

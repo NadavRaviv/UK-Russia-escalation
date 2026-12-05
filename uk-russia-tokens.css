@@ -69,6 +69,14 @@
   --z-dropdown: 100;
   --z-sticky: 200;
   --z-modal: 400;
+
+  /* Domain 6 only. The other five cards keep the gold meter.
+     Teal sits clear of that gold, of UK blue, of Russia red, of the grey third-party dot, and of green. */
+  --color-domain-cyber: oklch(40% 0.12 185);
+}
+
+html[data-theme="dark"] {
+  --color-domain-cyber: oklch(78% 0.11 185);
 }
 
 /* Index · neutral chooser page */
