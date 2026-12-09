@@ -1,5 +1,5 @@
 // Regenerates options-data.js from the live tracker page so the four redesign
-// options always render the same 69 rows, bands and domains as the real site.
+// options always render the same 70 rows, bands and domains as the real site.
 import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import vm from "node:vm";
