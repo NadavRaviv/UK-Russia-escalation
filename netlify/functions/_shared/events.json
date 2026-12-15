@@ -1312,5 +1312,23 @@
       "title": "בריטניה מאשימה את מרכז 16 של ה-FSB במתקפת סייבר ביוני על מגזר האנרגיה שלה ומטילה סנקציות על היחידה",
       "why": "ב-14 בדצמבר 2026 אמרה ממשלת בריטניה שמרכז 16 של ה-FSB של רוסיה ”כמעט בוודאות” ביצע מתקפת סייבר נגד יעד במגזר האנרגיה של בריטניה ביוני 2026. הממשלה אמרה שההשפעה הייתה מוגבלת ובשום שלב לא איימה על אספקת האנרגיה של בריטניה, אך ”הכוונה העוינת הייתה ברורה”. גורמים רשמיים לא נקבו בשם היעד; השר לביטחון דן ג׳ארוויס כינה אותו ”יעד בקנה מידה קטן”, והגרדיאן מבין שהדבר לא נגע במגזר הגרעין. ראש הממשלה אנדי ברנהאם כינה זאת ”המתקפה הראשונה בהשראת מדינה רוסית על תשתית האנרגיה של בריטניה”. הממשלה אמרה שההערכה באה מקהילת המודיעין של בריטניה, שפעלה עם בעלות ברית פולניות, ושמנכ״לים של חברות אנרגיה תודרכו כיצד להגן על המערכות שלהם. באותו יום הוסיף ה-FCDO את מרכז 16 של ה-FSB (גם כיחידה 71330, עם כינויים ובהם Berserk Bear, Energetic Bear ו-Turla) לרשימת הסנקציות של בריטניה לפי Cyber (Sanctions) (EU Exit) Regulations 2020, מזהה ייחודי CYB0130, עם הקפאת נכסים ואיסור כהונת דירקטורים. בריטניה והאיחוד האירופי כבר האשימו את אותה יחידה (יולי 2026) במתקפה של דצמבר 2025 על רשת החשמל בפולין. מתקפת יוני עצמה ישנה; מה שחדש ב-14 בדצמבר הוא הייחוס הרשמי וההכללה. רמה 3 משום שנאמרת השלכה (כוונה עוינת נגד תשתית אנרגיה), ולא רמה 4 משום שלא ננקב יעד מסוים."
     }
+  },
+  {
+    "n": 74,
+    "date": "2026-12-14",
+    "approx": false,
+    "side": "uk",
+    "en": {
+      "label": "14 DEC 2026",
+      "short": "UK names Russia war plans",
+      "title": "Defence chief reveals ARCULUS and BRASSPIPE war plans against a Russian attack",
+      "why": "On 14 December 2026, in his annual RUSI lecture, Chief of the Defence Staff Air Chief Marshal Sir Rich (Richard) Knighton said the UK's overarching campaign to generate warfighting readiness is Op Forceful, with two parts. ARCULUS is “our plan for homeland defence and the transition to conflict”. BRASSPIPE is “our part in SACEUR's plan to deter and defend NATO over the next few years”. He said SACEUR had issued orders for nations' forces to be ready for a potential Russian aggression over the next few years. He said some UK capabilities “will be at their lowest point in the next year or so” because equipment was retired before replacements were ready. The Guardian reported the plans are the military's contribution to a revival of the UK's Cold War “warbook” planning system. The plans' contents were not published and no deployment tied to them has been reported. Band 2 because Russia is named but no consequence or specific object is stated."
+    },
+    "he": {
+      "label": "14 בדצמבר 2026",
+      "short": "בריטניה נוקבת בתוכניות מלחמה נגד רוסיה",
+      "title": "ראש מטה ההגנה חושף את תוכניות המלחמה ARCULUS ו-BRASSPIPE נגד תקיפה רוסית",
+      "why": "ב-14 בדצמבר 2026, בהרצאתו השנתית ב-RUSI, אמר ראש מטה ההגנה, מרשל האוויר סר ריץ׳ (ריצ׳רד) נייטון, שהמערכה הכוללת של בריטניה ליצירת מוכנות ללחימה היא Op Forceful, ובה שני חלקים. ARCULUS היא ”התוכנית שלנו להגנת המולדת ולמעבר לעימות”. BRASSPIPE היא ”החלק שלנו בתוכנית של SACEUR להרתיע ולהגן על נאט״ו בשנים הקרובות”. הוא אמר ש-SACEUR הוציא פקודות שכוחות המדינות יהיו מוכנים לתוקפנות רוסית אפשרית בשנים הקרובות. הוא אמר שחלק מהיכולות של בריטניה ”יהיו בנקודת השפל שלהן בשנה הקרובה בערך”, משום שציוד יצא משירות לפני שהתחליפים היו מוכנים. הגרדיאן דיווח שהתוכניות הן תרומת הצבא להחייאת מערכת התכנון של ”ספר המלחמה” מתקופת המלחמה הקרה בבריטניה. תוכן התוכניות לא פורסם, ולא דווח על פריסה הקשורה אליהן. רמה 2 משום שרוסיה נקובה אך לא נאמרת השלכה ולא ננקב מושא מסוים."
+    }
   }
 ]
