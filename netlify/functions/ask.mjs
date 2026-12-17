@@ -8,8 +8,8 @@
  */
 import events from "./_shared/events.json" with { type: "json" };
 
-if (!Array.isArray(events) || events.length !== 75) {
-  throw new Error("events.json must contain the 75 timeline rows");
+if (!Array.isArray(events) || events.length !== 76) {
+  throw new Error("events.json must contain the 76 timeline rows");
 }
 
 export const EVENTS = events;
