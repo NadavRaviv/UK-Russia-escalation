@@ -16,10 +16,13 @@ try { if (localStorage.getItem("uk-ru-theme") === "dark") document.documentEleme
 <link rel="stylesheet" href="./uk-russia-tokens.css">
 <link rel="stylesheet" href="./redesign-options/options-base.css">
 <link rel="stylesheet" href="./redesign-options/option-c.css">
+<link rel="stylesheet" href="./ukru-affectui.css">
 </head>
 <body>
 <main id="main">
   <section class="hero" aria-labelledby="h1" id="hero"></section>
+
+  <div class="wrap" id="ukru-affectui" data-page="plot"></div>
 
   <section class="section wrap" id="plot" aria-labelledby="plot-h"></section>
 
@@ -33,6 +36,7 @@ try { if (localStorage.getItem("uk-ru-theme") === "dark") document.documentEleme
 <script src="./redesign-options/options-data.js"></script>
 <script src="./redesign-options/options-shared.js"></script>
 <script src="./site-nav.js"></script>
+<script src="./js/ukru-affectui.js"></script>
 <script>
 (function () {
   const { U, PHOTOS, DOMAIN_PHOTO, photoFor, img, creditInner, esc, initLang, t, ev, count, sideTag, ringMark, whyHtml, sourcesHtml } = window.UKRU_UI;
