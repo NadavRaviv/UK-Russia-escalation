@@ -1,0 +1,175 @@
+/* Hallmark · component: record-glance · genre: editorial
+ * states: default · hover · focus · active · disabled n/a · loading n/a · error n/a · success n/a
+ * contrast: pass — uses uk-russia-tokens.css
+ * affectUI Card, Badge, Number Ticker and Tooltip, mapped onto the locked site tokens. */
+
+:root,
+[data-option="c"],
+html[data-theme="dark"] [data-option="c"] {
+  --aui-font: var(--font-body);
+  --aui-font-mono: var(--font-body);
+  --aui-radius: var(--radius-sm);
+  --aui-radius-sm: var(--radius-sm);
+  --aui-radius-lg: var(--radius-md);
+  --aui-ink: var(--color-ink);
+  --aui-muted: var(--color-muted);
+  --aui-placeholder: var(--color-muted);
+  --aui-surface: var(--color-paper);
+  --aui-subtle: var(--color-paper-2);
+  --aui-overlay: var(--color-paper);
+  --aui-border: var(--color-rule);
+  --aui-border-strong: var(--color-rule);
+  --aui-primary: var(--color-accent);
+  --aui-on-primary: var(--color-on-accent);
+  --aui-focus: var(--color-focus);
+  --aui-info: var(--color-uk);
+  --aui-info-soft: color-mix(in srgb, var(--color-uk) 14%, var(--color-paper));
+  --aui-danger: var(--color-ru);
+  --aui-ease: var(--ease-out);
+}
+
+#ukru-affectui {
+  min-width: 0;
+}
+
+#ukru-affectui:empty {
+  display: none;
+}
+
+.ukru-glance.ukru-glance {
+  width: 100%;
+  max-width: var(--page-max);
+  margin-inline: auto;
+  margin-block: var(--space-lg) 0;
+  font-family: var(--font-body);
+}
+
+.home + #ukru-affectui .ukru-glance,
+#home + #ukru-affectui .ukru-glance {
+  margin-block-start: 0;
+}
+
+.ukru-glance .ui-crd__title {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  font-style: normal;
+  color: var(--color-ink);
+}
+
+.ukru-glance .ui-crd__desc {
+  font-size: var(--text-sm);
+  line-height: var(--leading-body);
+  color: var(--color-muted);
+  max-width: var(--measure);
+}
+
+.ukru-glance__badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-2xs);
+}
+
+.ukru-glance__stats {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr));
+  gap: var(--space-md) var(--space-lg);
+  margin: 0;
+}
+
+.ukru-glance__stat {
+  min-width: 0;
+}
+
+.ukru-glance__stat dt {
+  margin: 0;
+}
+
+.ukru-glance__stat dd {
+  margin: var(--space-2xs) 0 0;
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 600;
+  line-height: var(--leading-tight);
+  color: var(--color-ink);
+}
+
+.ukru-glance__stat.is-lead dd {
+  font-size: var(--text-2xl);
+}
+
+.ukru-glance__tip {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-muted);
+  font: inherit;
+  font-size: var(--text-xs);
+  line-height: var(--leading-snug);
+  text-align: start;
+  cursor: help;
+}
+
+.ukru-glance__tip:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+.ukru-glance__bands {
+  display: grid;
+  gap: var(--space-sm);
+  margin-block-start: var(--space-md);
+  padding-block-start: var(--space-md);
+  border-block-start: var(--rule-hair) solid var(--color-rule);
+}
+
+.ukru-glance__bands-label {
+  margin: 0;
+  font-size: var(--text-xs);
+  color: var(--color-muted);
+}
+
+.ukru-glance__bands ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm) var(--space-md);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ukru-glance__band {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-ink);
+  font: inherit;
+  font-size: var(--text-sm);
+  text-align: start;
+  cursor: help;
+}
+
+.ukru-glance__band:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+@media (max-width: 40rem) {
+  .ukru-glance__stats {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ukru-glance .ui-nt__col[data-enter] {
+    animation: none;
+  }
+}

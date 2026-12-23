@@ -1,2 +1,4 @@
 .netlify
 /hallmark/
+node_modules/
+

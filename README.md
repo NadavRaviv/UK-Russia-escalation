@@ -24,7 +24,14 @@ npx skills@latest add emilkowalski/skills
 
 ## Running it
 
-Open `uk-russia-merged-timeline.html` in a browser. There is no build step and no dependency beyond Google Fonts, loaded from a CDN — so the page needs network access for its typefaces, and every visitor makes a request to Google. Self-host the fonts or swap in a system stack if that matters for your deployment.
+Open `uk-russia-merged-timeline.html` in a browser. The pages stay static HTML. A small React 19 island (`js/ukru-affectui.js`) adds affectUI Card, Badge, Number Ticker and Tooltip counts on each live page. The built island is committed, so Netlify can keep publishing the repo root with no build. To rebuild the island after editing `src/` or `components/ui/`:
+
+```bash
+npm install
+npm run build
+```
+
+Google Fonts still load from a CDN — so the page needs network access for its typefaces, and every visitor makes a request to Google. Self-host the fonts or swap in a system stack if that matters for your deployment.
 
 ## Netlify deploy
 
