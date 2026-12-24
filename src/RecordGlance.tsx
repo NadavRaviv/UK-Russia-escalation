@@ -10,7 +10,7 @@ type Page = "home" | "timeline" | "plot" | "ladder";
 const COPY = {
   en: {
     title: "The record, counted",
-    home: "Counts from the same 78 dated events. This page still holds none of the rows.",
+    home: "Counts from the same 79 dated events. This page still holds none of the rows.",
     timeline: "Counts from the rows on this page. The list, bands, domains and plot stay as they are.",
     plot: "Counts from the same record as the plot. Each dot is still one logged event.",
     ladder: "Counts from the same dated record the ladder places on its rungs.",
@@ -35,7 +35,7 @@ const COPY = {
   },
   he: {
     title: "התיעוד, בספירה",
-    home: "ספירה מאותם 78 אירועים מתוארכים. בדף הזה עדיין אין שורות.",
+    home: "ספירה מאותם 79 אירועים מתוארכים. בדף הזה עדיין אין שורות.",
     timeline: "ספירה מהשורות בדף הזה. הרשימה, הרמות, התחומים והתרשים נשארים כפי שהם.",
     plot: "ספירה מאותו תיעוד של התרשים. כל נקודה עדיין אירוע אחד ברישום.",
     ladder: "ספירה מאותו תיעוד מתוארך שהסולם מניח על שלביו.",

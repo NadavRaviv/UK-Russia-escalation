@@ -29,21 +29,21 @@ test("the live pages still carry every current HTML file", () => {
   }
 });
 
-test("the audit is still 78 events, with the same side split", () => {
+test("the audit is still 79 events, with the same side split", () => {
   const page = pageEvents();
   const data = dataEvents();
-  assert.equal(page.length, 78);
-  assert.equal(data.length, 78);
+  assert.equal(page.length, 79);
+  assert.equal(data.length, 79);
   assert.deepEqual(
     data.map((event) => event.date),
     page.map((event) => event.date),
   );
-  assert.equal(page.filter((event) => event.side === "ru").length, 31);
+  assert.equal(page.filter((event) => event.side === "ru").length, 32);
   assert.equal(page.filter((event) => event.side === "uk").length, 45);
   assert.equal(page.filter((event) => event.side === "ot").length, 2);
   assert.deepEqual(
     [1, 2, 3, 4].map((band) => page.filter((event) => event.band === band).length),
-    [17, 42, 11, 8],
+    [17, 43, 11, 8],
   );
 });
 
