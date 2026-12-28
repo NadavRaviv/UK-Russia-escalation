@@ -26,13 +26,13 @@ function post(body, ip = "203.0.113.10") {
   );
 }
 
-test("the shipped index is the 79 timeline rows, in order", () => {
+test("the shipped index is the 80 timeline rows, in order", () => {
   const html = fs.readFileSync("uk-russia-merged-timeline.html", "utf8");
   const start = html.indexOf("const EVENTS = ");
   const end = html.indexOf("\n];\n", start);
   const pageEvents = Function(html.slice(start, end + 3) + "\nreturn EVENTS;")();
-  assert.equal(pageEvents.length, 79);
-  assert.equal(EVENTS.length, 79);
+  assert.equal(pageEvents.length, 80);
+  assert.equal(EVENTS.length, 80);
   assert.deepEqual(EVENTS.map((event) => event.date), pageEvents.map((event) => event.date));
   assert.equal(EVENTS.filter((event) => event.date === "2026-09-29").length, 1);
   assert.ok(EVENTS.some((event) => event.date === "2026-09-29" && /nuclear/i.test(event.en.title)));
@@ -84,7 +84,14 @@ test("the shipped index is the 79 timeline rows, in order", () => {
   assert.ok(EVENTS.some((event) => event.date === "2026-12-23" && /Alexey Iakovlev/.test(event.en.why)));
   assert.ok(EVENTS.some((event) => event.date === "2026-12-23" && /would not attend/.test(event.en.why)));
   assert.ok(EVENTS.some((event) => event.date === "2026-12-23" && /סר בן וולאס/.test(event.he.why)));
-  assert.equal(EVENTS.at(-1).date, "2026-12-23");
+  assert.ok(EVENTS.some((event) => event.date === "2026-12-27" && /Shefa-2 cable/.test(event.en.title)));
+  assert.ok(EVENTS.some((event) => event.date === "2026-12-27" && /Shadow tankers near Shefa-2 cable/.test(event.en.short)));
+  assert.ok(EVENTS.some((event) => event.date === "2026-12-27" && /Listiga and Prisma/.test(event.en.why)));
+  assert.ok(EVENTS.some((event) => event.date === "2026-12-27" && /15:58 GMT/.test(event.en.why)));
+  assert.ok(EVENTS.some((event) => event.date === "2026-12-27" && /25 December/.test(event.en.why)));
+  assert.ok(EVENTS.some((event) => event.date === "2026-12-27" && /No damage was reported/.test(event.en.why)));
+  assert.ok(EVENTS.some((event) => event.date === "2026-12-27" && /Shefa-2/.test(event.he.why)));
+  assert.equal(EVENTS.at(-1).date, "2026-12-27");
 });
 
 test("the page keeps six view tabs and the Hebrew standfirst", () => {
@@ -102,7 +109,7 @@ test("the page keeps six view tabs and the Hebrew standfirst", () => {
   assert.match(html, /id="whyClose"/);
   assert.equal((html.match(/class="popup-x"/g) || []).length, 2);
   assert.match(html, /getElementById\("munger-x"\)\.addEventListener\("click", cancelMungerGate\)/);
-  assert.equal((html.match(/date:"2026-/g) || []).length, 79);
+  assert.equal((html.match(/date:"2026-/g) || []).length, 80);
   assert.equal(html.includes("COGNEE_API_KEY"), false);
 });
 
