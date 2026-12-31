@@ -109,6 +109,10 @@ try { if (localStorage.getItem("uk-ru-theme") === "dark") document.documentEleme
     const u = U.ui[lang];
     const c = COPY[lang];
     document.title = u.title;
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) metaDesc.setAttribute("content", lang === "he"
+      ? "שמונים אירועים מתוארכים בהסלמה בין בריטניה לרוסיה, לפי סכנה והשפעה, עם סרגל תאריכים, סינון לפי תחום ומקורות."
+      : "Eighty dated UK–Russia events placed by danger and impact, with a date slider, domain filters and sources.");
 
     $("hero").innerHTML = `<div class="hero__bg">${img("destroyer", { w: 1280, ratio: 1.6, sizes: "100vw", eager: true, alt: lang === "he" ? "משחתת אפורה בים הפתוח תחת שמיים מעורפלים" : undefined })}</div>
       <div class="wrap hero__inner">

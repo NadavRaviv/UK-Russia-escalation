@@ -13,6 +13,7 @@
 })();
 </script>
 <title>Escalation ladder: UK–Russia against three wars</title>
+<meta name="description" content="UK–Russia events placed on an escalation ladder and compared with four earlier wars on the same clock.">
 <!-- Layout and copy aligned to Claude artifact 43FX18mJY88DT5eWYzpFe1 -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -278,7 +279,7 @@ if (!document.documentElement.classList.contains("embed")) {
 
 <script>
 const RUNGS = [
-  {n:0, title:"No direct link", heTitle:"אין קשר ישיר", heAxis:"אין קשר", def:"Background; your green rows", heDef:"רקע; השורות הירוקות"},
+  {n:0, title:"No direct link", heTitle:"אין קשר ישיר", heAxis:"אין קשר", def:"Background; rows with no direct link to Britain", heDef:"רקע; שורות בלי קשר ישיר לבריטניה"},
   {n:1, title:"Media / PR", heTitle:"תקשורת", heAxis:"תקשורת", def:"Headlines, speeches, disclosures", heDef:"כותרות, נאומים, חשיפות"},
   {n:2, title:"Diplomatic", heTitle:"דיפלומטיה", heAxis:"דיפלומטיה", def:"Expulsions, envoys, talks, ceasefires", heDef:"גירושים, שליחים, שיחות, הפסקות אש"},
   {n:3, title:"Explicit threat", heTitle:"איום מפורש", heAxis:"איום", def:"A target or consequence is named, ultimatum", heDef:"יעד או תוצאה נקובים, אולטימטום"},
@@ -322,8 +323,8 @@ const UK_EVENTS = [
   {date:"2026-08-27", rung:3, title:"Zakharova: British military targets could be struck", detail:"Named military targets."},
   {date:"2026-09-01", rung:2, title:"Moscow calls ambassador departure routine", detail:"De-escalating diplomatic framing; line drops."},
   {date:"2026-09-02", rung:3, title:"Putin will not rule out British-linked site strikes", detail:"Explicit threat at presidential rank."},
-  {date:"2026-09-06", rung:4, title:"Shadow-fleet AIS handshakes off British Isles", detail:"Grey-zone naval activity."},
-  {date:"2026-09-08", rung:7, suspected:true, title:"NATS system fault grounds 150+ flights", detail:"Suspected rung 7 at direction of editor; not attributed to Russia in sources."},
+  {date:"2026-09-06", rung:4, title:"Shadow-fleet tankers swap AIS identities off the British Isles", detail:"Grey-zone naval activity."},
+  {date:"2026-09-08", rung:7, suspected:true, title:"NATS system fault grounds 150+ flights", detail:"Suspected rung 7; not attributed to Russia in sources."},
   {date:"2026-09-10", rung:5, title:"Swindon drone-factory sabotage offer", detail:"Covert/proxy plot on UK soil."},
   {date:"2026-09-13", rung:5, title:"Drone hits train after Johnson's diplomatic movement", detail:"Proxy strike signal toward London."},
   {date:"2026-09-16", rung:1, title:"CDS Knighton: crisis point under Russian aggression", detail:"British media/speech."},
@@ -466,8 +467,8 @@ const HE = {
   "Zakharova: British military targets could be struck": ["זכארובה: יעדים צבאיים בריטיים עלולים להיות מותקפים", "יעדים צבאיים נקובים."],
   "Moscow calls ambassador departure routine": ["מוסקבה מכנה את עזיבת השגריר שגרתית", "מסגור דיפלומטי מרגיע; הקו יורד."],
   "Putin will not rule out British-linked site strikes": ["פוטין לא פוסל תקיפת אתרים הקשורים לבריטניה", "איום מפורש בדרג הנשיא."],
-  "Shadow-fleet AIS handshakes off British Isles": ["לחיצות יד ב־AIS של צי הצללים מול האיים הבריטיים", "פעילות ימית אפורה."],
-  "NATS system fault grounds 150+ flights": ["תקלת מערכת NATS קרקעה יותר מ־150 טיסות", "שלב 7 בחשד לפי הנחיית העורך; המקורות לא מייחסים לרוסיה."],
+  "Shadow-fleet tankers swap AIS identities off the British Isles": ["מכליות צי הצללים מחליפות זהות AIS מול האיים הבריטיים", "פעילות ימית אפורה."],
+  "NATS system fault grounds 150+ flights": ["תקלת מערכת NATS קרקעה יותר מ־150 טיסות", "שלב 7 בחשד; המקורות לא מייחסים לרוסיה."],
   "Swindon drone-factory sabotage offer": ["הצעת חבלה במפעל מזל״טים בסווינדון", "מזימה סמויה על אדמת בריטניה."],
   "Drone hits train after Johnson's diplomatic movement": ["מזל״ט פוגע ברכבת אחרי תנועה דיפלומטית של ג׳ונסון", "איתות תקיפה באמצעות צד שלישי כלפי לונדון."],
   "CDS Knighton: crisis point under Russian aggression": ["רמטכ״ל נייטון: נקודת משבר תחת תוקפנות רוסית", "נאום בריטי."],
@@ -791,10 +792,10 @@ const UI = {
     c5p: "The public record nine days before 7 October showed a de-escalation: Erez reopened and border riots stopped after Qatari mediation. The attack plan and the internal warnings never reached open sources. A flat or falling line is not proof of safety, and an OSINT timeline cannot see a deliberate surprise.",
     howH: "How this was coded, and its limits",
     how1: "Each event takes the highest rung its content reaches. A threat stays at rung 3 whoever makes it; authority (a Kremlin adviser against Putin) is noted in the detail, not in the rung. A de-escalating act, such as a ceasefire or Moscow calling the ambassador's departure routine, is placed at rung 2, so the line drops.",
-    how2: "Suspected events are placed at the rung they would reach if the suspicion were true, and drawn with dashed rings and dashed line segments. The two NATS failures are coded this way at your direction: no authority has attributed either to Russia, and for 8 September NATS and the government have said the evidence does not point to a cyberattack. The stats report confirmed and suspected separately.",
-    how3: "The UK–Russia rows are the 33 events in your repository's merged timeline, plus the 21 September failure; the 8 September row was recoded from green to suspected. Rows your colour rule marks green (no direct link to Britain) are hidden by default and shown as hollow points at their natural rung when switched on. They never join the line.",
-    how4: "The four historical lanes were compiled from widely reported events and carry no source links yet. They are a curated sample, not a complete record, so they do not meet your multi-outlet standard. The carrier and bomber dates in the US–Iran lane are checked against AP and CNN reporting.",
-    how5: "Density is an artefact here too. Every lane crowds near its anchor because attention rose, the same observation effect your README flags. Compare the rungs reached, not the number of points.",
+    how2: "Suspected events are placed at the rung they would reach if the suspicion were true, and drawn with dashed rings and dashed line segments. The two NATS failures are coded this way as suspected events: no authority has attributed either to Russia, and for 8 September NATS and the government have said the evidence does not point to a cyberattack. The stats report confirmed and suspected separately.",
+    how3: "The UK–Russia rows are the 33 events in the merged timeline, plus the 21 September failure; the 8 September row was recoded from green to suspected. Rows the colour rule marks green (no direct link to Britain) are hidden by default and shown as hollow points at their natural rung when switched on. They never join the line.",
+    how4: "The four historical lanes were compiled from widely reported events and carry no source links yet. They are a curated sample, not a complete record, so they do not meet a multi-outlet standard. The carrier and bomber dates in the US–Iran lane are checked against AP and CNN reporting.",
+    how5: "Density is an artefact here too. Every lane crowds near its anchor because attention rose, the same observation effect the method notes flag. Compare the rungs reached, not the number of points.",
     how6: "The shapes suggest; they do not predict. Two nuclear-armed states, one inside NATO, do not escalate on the same terms as a state and a non-state group.",
     foot: 'UK–Russia data: <a href="https://github.com/NadavRaviv/UK-Russia-escalation">github.com/NadavRaviv/UK-Russia-escalation</a>, merged timeline, 1 Feb – 21 Sep 2026. Anchor for that lane: 23 September 2026.',
     statHi: "Highest rung before anchor",
@@ -884,6 +885,10 @@ function applyStatic(){
     if (pack[key] != null) el.alt = pack[key];
   });
   document.title = pack.docTitle;
+  const metaDesc = document.querySelector('meta[name="description"]');
+  if (metaDesc) metaDesc.setAttribute("content", lang === "he"
+    ? "אירועי בריטניה–רוסיה על סולם הסלמה, בהשוואה לארבע מלחמות קודמות על אותו שעון."
+    : "UK–Russia events placed on an escalation ladder and compared with four earlier wars on the same clock.");
   document.documentElement.lang = lang;
   const main = document.getElementById("main");
   if (main) {

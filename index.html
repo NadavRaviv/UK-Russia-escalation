@@ -455,6 +455,10 @@ try { if (localStorage.getItem("uk-ru-theme") === "dark") document.documentEleme
     home.lang = lang;
     home.dir = lang === "he" ? "rtl" : "ltr";
     document.title = lang === "he" ? "בחרו זווית — ההסלמה בין בריטניה לרוסיה" : "Choose an angle — UK–Russia escalation";
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) metaDesc.setAttribute("content", lang === "he"
+      ? "פרויקט אישי ללמידה של עיצוב, ויזואליזציה, ממשק וחוויית משתמש. רק אירועים שכבר פורסמו, בלי קביעה אם מצב בטוח."
+      : "A personal project for learning design, visualisation, UI, and UX. Public events only, not a finding about whether a situation is safe.");
 
     const marks = c.marks.map(([name, body]) =>
       `<div><dt>${esc(name)}</dt><dd>${esc(body)}</dd></div>`
