@@ -95,6 +95,11 @@ html[data-theme="dark"] [data-option="c"] {
   color: var(--color-ink);
 }
 
+.ukru-glance .ui-nt {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
 .ukru-glance__stat.is-lead dd {
   font-size: var(--text-2xl);
 }

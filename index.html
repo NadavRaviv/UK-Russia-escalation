@@ -358,19 +358,19 @@ try { if (localStorage.getItem("uk-ru-theme") === "dark") document.documentEleme
 
   const COPY = {
     en: {
-      title: "Choose where to read",
-      lede: "One dated record of the UK–Russia escalation, taken from public reporting. This page holds none of the rows. Pick an angle here, or from the bar.",
+      title: "Choose how to explore the record",
+      lede: "One dated record of the UK–Russia escalation, taken from public reporting. Pick a view below or from the menu.",
       london: "Elizabeth Tower, London.",
       moscow: "Moscow Kremlin.",
-      warnH: "Not a finding about danger",
+      warnH: "This is not a safety assessment",
       warn: [
         "I do not work for MI6, and I do not have the full picture. What is here is a partial set of events that were already public.",
-        "This is a personal project for learning design, visualisation, UI, and UX. It does not decide whether a situation is safe. It is not a recommendation to feel in danger, or to feel that you are not.",
+        "This is a personal project for learning design, visualisation, UI, and UX. It does not decide whether a situation is safe. It shouldn't be used to judge whether you're in danger.",
       ],
       whatH: "What this is",
       what: [
-        "An open-source audit. Each row is a dated event with a side, a grade, and a source you can open. Earlier sets graded the two sides on different questions. This set uses one rule throughout: whether Britain is the named object of the signal. That is the question a source can answer.",
-        "The angles do not add events. They cut the same rows. How alarming a row is, how directly Britain is named, and what kind of object is in play are judgements, and they are marked as judgements. The source stays on the row.",
+        "An open-source audit. Each row is a dated event with a side, a grade, and a source you can open. Earlier sets graded the two sides on different questions. This set uses one rule throughout: whether Britain is named as the target. That is the question a source can answer.",
+        "The angles do not add events. Each view shows the same events in a different way. How alarming a row is, how directly Britain is named, and what kind of object is in play are judgements, and they are marked as judgements. The source stays on the row.",
       ],
       readH: "How to read a row",
       marks: [
@@ -385,18 +385,18 @@ try { if (localStorage.getItem("uk-ru-theme") === "dark") document.documentEleme
       plot: `Plot, in the bar, opens the danger-and-impact cut on its own page: the chart and the row you select. <a href="./uk-russia-plot.html">Open Plot</a>`,
     },
     he: {
-      title: "בחרו מאיפה לקרוא",
-      lede: "תיעוד מתוארך אחד של ההסלמה בין בריטניה לרוסיה, מתוך דיווח פומבי. בדף הזה אין שורות. בחרו זווית כאן, או מהסרגל.",
+      title: "בחרו איך לעיין באירועים",
+      lede: "מבט כרונולוגי על ההסלמה בין בריטניה לרוסיה, על סמך דיווחים פומביים. בחרו תצוגה כאן או בתפריט.",
       london: "מגדל אליזבת, לונדון.",
       moscow: "הקרמלין, מוסקבה.",
-      warnH: "לא ממצא על סכנה",
+      warnH: "זו אינה הערכת מצב ביטחוני",
       warn: [
         "אני לא עובד ב־MI6, ואין לי את התמונה המלאה. מה שמופיע כאן הוא חלק מהאירועים שכבר פורסמו בפומבי.",
         "זה פרויקט אישי ללמידה של עיצוב, ויזואליזציה, UI ו־UX. הוא אינו קובע אם מצב בטוח או לא. הוא אינו המלצה להרגיש סכנה, או להרגיש שאין סכנה.",
       ],
       whatH: "מה זה",
       what: [
-        "ביקורת בקוד פתוח. כל שורה היא אירוע מתוארך עם צד, דירוג, ומקור שאפשר לפתוח. מערכים קודמים דירגו את שני הצדדים לפי שאלות שונות. המערך הזה מחיל כלל אחד לכל אורכו: האם בריטניה היא המושא הנקוב של האיתות. זו השאלה שמקור יכול לענות עליה.",
+        "ניתוח מידע מקוד פתוח. כל שורה היא אירוע מתוארך עם צד, דירוג, ומקור שאפשר לפתוח. מערכים קודמים דירגו את שני הצדדים לפי שאלות שונות. המערך הזה מחיל כלל אחד לכל אורכו: האם בריטניה היא המושא הנקוב של האיתות. זו השאלה שמקור יכול לענות עליה.",
         "הזוויות אינן מוסיפות אירועים. הן חותכות את אותן שורות. עד כמה שורה מדאיגה, עד כמה בריטניה נקובה במפורש, ואיזה סוג מושא עומד על הפרק — אלה שיפוטים, והם מסומנים כשיפוטים. המקור נשאר על השורה.",
       ],
       readH: "איך קוראים שורה",
@@ -421,13 +421,13 @@ try { if (localStorage.getItem("uk-ru-theme") === "dark") document.documentEleme
     },
     {
       view: "kanban",
-      en: ["Bands", "Sort by how explicitly Britain is the object, not by how loud the row is. A routine diplomatic note and a named strike threat stop sharing a pile. The top band also asks whether that named object sits under a strike threat or a concealed act."],
-      he: ["רמות", "למיין לפי מידת המפורשות שבה בריטניה היא המושא, לא לפי עוצמת הרעש. פתק דיפלומטי שגרתי ואיום תקיפה נקוב מפסיקים לחלוק ערימה. הרמה העליונה שואלת גם אם המושא הנקוב יושב תחת איום תקיפה או מעשה מוסתר."],
+      en: ["Bands", "Sort by how explicitly Britain is the object, not by how loud the row is. This separates routine diplomatic notes from threats against a named target. The top band also asks whether that named object sits under a strike threat or a concealed act."],
+      he: ["רמות", "למיין לפי מידת המפורשות שבה בריטניה היא המושא, לא לפי עוצמת הרעש. כך אפשר להבחין בין איגרת דיפלומטית שגרתית לבין איום לתקוף יעד מסוים. הרמה העליונה שואלת גם אם המושא הנקוב יושב תחת איום תקיפה או מעשה מוסתר."],
     },
     {
       view: "domain",
       en: ["Domain", "Sort by the kind of thing in play: offline military systems, a war zone, physical civilian systems, a city or diplomatic space, money and sanctions, or cyber, electronic warfare and digital infrastructure. A sanctions package and a strike on a refinery stop looking like the same kind of event."],
-      he: ["תחום", "למיין לפי סוג הדבר שעומד על הפרק: מערכות צבאיות פיזיות, זירת מלחמה, מערכות אזרחיות פיזיות, עיר או מרחב דיפלומטי, כסף וסנקציות, או סייבר, לוחמה אלקטרונית ותשתית דיגיטלית. חבילת סנקציות ותקיפת בית זיקוק מפסיקות להיראות כאותו סוג אירוע."],
+      he: ["תחומים", "למיין לפי סוג הדבר שעומד על הפרק: מערכות צבאיות פיזיות, זירת מלחמה, מערכות אזרחיות פיזיות, עיר או מרחב דיפלומטי, כסף וסנקציות, או סייבר, לוחמה אלקטרונית ותשתית דיגיטלית. חבילת סנקציות ותקיפת בית זיקוק מפסיקות להיראות כאותו סוג אירוע."],
     },
     {
       view: "danger",
@@ -437,7 +437,7 @@ try { if (localStorage.getItem("uk-ru-theme") === "dark") document.documentEleme
     {
       view: "ladder",
       en: ["Levels", "Set the record on an escalation ladder, from media attention up to civilians harmed, and put other wars on the same clock. “How high” becomes a comparison."],
-      he: ["רמות מעלה/מטה", "להניח את התיעוד על סולם הסלמה, מתשומת לב תקשורתית ועד פגיעה באזרחים, ולהעמיד מלחמות אחרות על אותו שעון. ״כמה גבוה״ הופך להשוואה."],
+      he: ["סולם הסלמה", "להניח את התיעוד על סולם הסלמה, מתשומת לב תקשורתית ועד פגיעה באזרחים, ולהעמיד מלחמות אחרות על אותו שעון. ״כמה גבוה״ הופך להשוואה."],
     },
     {
       view: "munger",
@@ -454,7 +454,7 @@ try { if (localStorage.getItem("uk-ru-theme") === "dark") document.documentEleme
     const home = document.getElementById("home");
     home.lang = lang;
     home.dir = lang === "he" ? "rtl" : "ltr";
-    document.title = lang === "he" ? "בחרו זווית — הסלמה בריטניה–רוסיה" : "Choose an angle — UK–Russia escalation";
+    document.title = lang === "he" ? "בחרו זווית — ההסלמה בין בריטניה לרוסיה" : "Choose an angle — UK–Russia escalation";
 
     const marks = c.marks.map(([name, body]) =>
       `<div><dt>${esc(name)}</dt><dd>${esc(body)}</dd></div>`
