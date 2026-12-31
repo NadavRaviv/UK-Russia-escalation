@@ -146,7 +146,7 @@ export function NumberTicker({ value, format, locale, duration = 900, delay = 0,
       <style href="ui-number-ticker" precedence="default">
         {css}
       </style>
-      <span ref={root} className={["ui-nt", className].filter(Boolean).join(" ")} aria-live="polite">
+      <span ref={root} className={["ui-nt", className].filter(Boolean).join(" ")} dir="ltr" aria-live="polite">
         <span className="ui-nt__sr">{text}</span>
         <span className="ui-nt__track" aria-hidden="true">
           {parts.map((p) =>
@@ -193,6 +193,9 @@ const css = /* css */ `
   line-height: var(--ui-nt-lh);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
+  /* Digits stay left-to-right even when the page is Hebrew. */
+  direction: ltr;
+  unicode-bidi: isolate;
 }
 .ui-nt__sr {
   position: absolute;

@@ -9,7 +9,7 @@ type Page = "home" | "timeline" | "plot" | "ladder";
 
 const COPY = {
   en: {
-    title: "The record, counted",
+    title: "The record in numbers",
     home: "Counts from the same 80 dated events. This page still holds none of the rows.",
     timeline: "Counts from the rows on this page. The list, bands, domains and plot stay as they are.",
     plot: "Counts from the same record as the plot. Each dot is still one logged event.",

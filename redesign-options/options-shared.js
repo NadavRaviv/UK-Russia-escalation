@@ -14,7 +14,7 @@
     f35: { id: "1663011674120-bae80b78377c", page: "g7WUOP7bkTw", by: "Rama Laksono", alt: "A stealth fighter banking through a bank of cloud" },
     cooling: { id: "1689456852106-f9531a517c8b", pos: "50% 40%", page: "8rtotUvnp8U", by: "Andry Sagatelov", alt: "Cooling towers rising into mist" },
     cooling2: { id: "1772376920794-326f1bc87be6", page: "cEu42Y4E6SI", by: "Energie-portal.sk", alt: "Cooling towers releasing steam over a ploughed field" },
-    destroyer: { id: "1719553946838-1190abdeee92", page: "8dJM0LwzsfU", by: "Abdullah Al Hasan", alt: "A grey destroyer on open sea under a hazy sky" },
+    destroyer: { id: "1719553946838-1190abdeee92", page: "8dJM0LwzsfU", by: "Abdullah Al Hasan", alt: "A grey destroyer on open sea under a hazy sky", altHe: "משחתת אפורה בים הפתוח תחת שמיים מעורפלים" },
     refinery: { id: "1722246128616-76c934278e0a", pos: "50% 28%", view: "inset(0 0 36% 0)", page: "3svqKKUUDRY", by: "Buddy AN", alt: "Refinery silhouettes against a dusk sky" },
     atc: { id: "1723059518530-1feec72f2771", pos: "50% 40%", page: "XmLULwMRxcU", by: "Johannes Heel", alt: "An air traffic control tower at dusk with an aircraft on approach" },
     westminster: { id: "1750872310330-80191a871b36", pos: "50% 40%", page: "xnqYSIK6UA0", by: "Martine Mussies", alt: "The Palace of Westminster under a cloudy sky" },
@@ -55,7 +55,8 @@
     const widths = [480, 800, 1280, 1920].filter((x) => x <= Math.max(w * 2, 800));
     const srcset = widths.map((x) => `${url(key, x)} ${x}w`).join(", ");
     const h = Math.round(w / ratio);
-    return `<img class="${cls}" src="${url(key, w)}" srcset="${srcset}" sizes="${sizes}" width="${w}" height="${h}" alt="${esc(alt ?? PHOTOS[key].alt)}" style="object-position:${PHOTOS[key].pos || "50% 50%"}${PHOTOS[key].view ? `;object-view-box:${PHOTOS[key].view}` : ""}" ${eager ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}>`;
+    const photoAlt = alt ?? (lang === "he" && PHOTOS[key].altHe ? PHOTOS[key].altHe : PHOTOS[key].alt);
+    return `<img class="${cls}" src="${url(key, w)}" srcset="${srcset}" sizes="${sizes}" width="${w}" height="${h}" alt="${esc(photoAlt)}" style="object-position:${PHOTOS[key].pos || "50% 50%"}${PHOTOS[key].view ? `;object-view-box:${PHOTOS[key].view}` : ""}" ${eager ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}>`;
   }
 
   const creditInner = (key, lang) => {

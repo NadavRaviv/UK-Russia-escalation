@@ -537,6 +537,7 @@ html[lang="he"] .hero .lede {
   align-items: center;
   gap: var(--space-xs);
   min-height: var(--tap-min);
+  max-width: 100%;
   padding-inline: var(--space-md);
   border: var(--rule-hair) solid var(--color-rule);
   border-radius: var(--radius-pill);
@@ -545,7 +546,7 @@ html[lang="he"] .hero .lede {
   font-family: var(--font-body);
   font-size: var(--text-sm);
   font-weight: 600;
-  line-height: 1;
+  line-height: 1.2;
   white-space: nowrap;
   cursor: pointer;
 }

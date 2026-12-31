@@ -24,9 +24,9 @@
   const ANGLES = [
     ["outline", "Events", "אירועים"],
     ["kanban", "Bands", "רמות"],
-    ["domain", "Domain", "תחום"],
+    ["domain", "Domain", "תחומים"],
     ["danger", "Dangers", "סכנות"],
-    ["ladder", "Levels", "רמות מעלה/מטה"],
+    ["ladder", "Levels", "סולם הסלמה"],
     ["munger", "Biases & surprises", "הטיות והפתעות"],
   ];
 
@@ -35,10 +35,12 @@
   const COPY = {
     en: {
       home: "Home", plot: "Plot", statement: "Read the record.", angle: "Choose your angle", locked: "Locked",
+      skip: "Skip to content", pages: "Pages", angles: "Angles", language: "Language",
       credit: `Made by Grok Bot &amp; Cursor. Chef: <a href="https://www.nadav.agency" rel="noopener">Nadav Raviv</a>`,
     },
     he: {
       home: "בית", plot: "תרשים", statement: "קראו את התיעוד.", angle: "בחרו זווית", locked: "נעול",
+      skip: "דילוג לתוכן", pages: "דפים", angles: "זוויות", language: "שפה",
       /* The mark before the stop keeps it at the end of the clause, on the left. */
       credit: `נוצר על ידי Grok Bot ו־Cursor&#x200F;. שף: <a href="https://www.nadav.agency" rel="noopener">נדב רביב</a>`,
     },
@@ -108,7 +110,14 @@
     function paint() {
       const lang = langOf();
       const c = COPY[lang];
-      $("siteBrand").textContent = lang === "he" ? "מיפוי הסלמת בריטניה–רוסיה" : "Mapping UK-Russia escalation";
+      $("siteBrand").textContent = lang === "he" ? "מיפוי ההסלמה בין בריטניה לרוסיה" : "Mapping UK-Russia escalation";
+      skip.textContent = c.skip;
+      skip.lang = lang;
+      $("siteLinks").setAttribute("aria-label", c.pages);
+      $("siteSheetLinks").setAttribute("aria-label", c.pages);
+      $("angleBar").setAttribute("aria-label", c.angles);
+      $("siteSheetAngles").setAttribute("aria-label", c.angles);
+      header.querySelectorAll(".lang").forEach((el) => el.setAttribute("aria-label", c.language));
       $("siteMenuBtn").textContent = t("menu");
       // A bare timeline URL is the dated list. Dangers is only the Dangers control.
       const hashed = (/^#view=([a-z]+)$/.exec(location.hash) || [])[1];
