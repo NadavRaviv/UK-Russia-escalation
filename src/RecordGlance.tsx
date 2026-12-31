@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import { Badge } from "../components/ui/badge";
 import { Card, CardContent, CardHeader } from "../components/ui/card";
-import { NumberTicker } from "../components/ui/number-ticker";
 import { Tooltip } from "../components/ui/tooltip";
+import CountUp from "./react-bits/CountUp/CountUp";
 import { countRecord, readEvents, readLang, type RecordCounts } from "./site-data";
 
 type Page = "home" | "timeline" | "plot" | "ladder";
@@ -155,7 +155,10 @@ function Stat({
         </Tooltip>
       </dt>
       <dd>
-        <NumberTicker value={value} locale={locale} duration={900} />
+        <span className="ukru-glance__sr">{new Intl.NumberFormat(locale).format(value)}</span>
+        <span aria-hidden="true">
+          <CountUp to={value} from={0} duration={2} trigger="load" />
+        </span>
       </dd>
     </div>
   );

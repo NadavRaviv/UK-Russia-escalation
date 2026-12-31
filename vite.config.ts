@@ -14,8 +14,13 @@ export default defineConfig({
       fileName: () => "ukru-affectui.js",
     },
     outDir: "js",
-    emptyOutDir: true,
+    emptyOutDir: false,
     cssCodeSplit: false,
     sourcemap: false,
+    rollupOptions: {
+      output: {
+        assetFileNames: "ukru-affectui.css",
+      },
+    },
   },
 });

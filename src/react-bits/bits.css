@@ -1,0 +1,80 @@
+/* Hallmark · component: react-bits reading motion · genre: editorial
+ * Purpose: pace the headline, count the record, and sequence summary cards.
+ * Tokens: uk-russia-tokens.css. No decorative WebGL. */
+
+.ukru-split-host,
+.ukru-split {
+  display: block;
+  width: 100%;
+  max-width: inherit;
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  text-align: inherit;
+}
+
+.ukru-count-host {
+  display: inline;
+  font: inherit;
+  color: inherit;
+}
+
+.ukru-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.ukru-rise,
+.ukru-rise__motion,
+.ukru-adopt {
+  min-width: 0;
+  height: 100%;
+}
+
+.choices > .ukru-rise .choice {
+  height: 100%;
+}
+
+#bands > .ukru-rise {
+  flex: 1 1 0;
+  min-width: 210px;
+}
+
+.overview.layout-domain #bands > .ukru-rise {
+  min-width: 148px;
+}
+
+.overview.layout-outline #bands > .ukru-rise,
+.overview:not(.layout-kanban):not(.layout-domain) #bands > .ukru-rise {
+  flex: none;
+  width: 100%;
+  min-width: 0;
+}
+
+#ladderBar > .ukru-rise .ladder-seg {
+  height: 100%;
+}
+
+@media (max-width: 40rem) {
+  #bands > .ukru-rise {
+    flex: none;
+    width: 100%;
+    min-width: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ukru-rise__motion {
+    visibility: visible !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}
